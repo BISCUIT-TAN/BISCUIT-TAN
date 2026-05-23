@@ -4,32 +4,23 @@
 
   ![](https://komarev.com/ghpvc/?username=jadehariey&label=biscuits++&color=ff9a4d)
   
-![rena](https://media1.tenor.com/m/fuQLoOK5Z0UAAAAC/rena-ryuugu-anime.gif)
+![tkc](https://media1.tenor.com/m/43zh_6O1kfQAAAAC/crk-crob.gif)
 
 ‎ 
-
-![divid](https://64.media.tumblr.com/9ea69183a053a4be81223064d6945feb/c60f10c42893b859-65/s640x960/3cbbeeaa50be67478cca236e3b1f00de791d131d.pnj)
-
 </div>
 
 ‎ 
 
 
-hello im soda or quinn , generally ok w nicknames of sorts just dont be mean abt it.
-i am autistic and i have adhd , i am not inclined to talk abt my other conditions but
-dont be surprised when i act disordered or mentally unwell , because i most certainly am . 
+hihihihiiii im soda or azure . most responsive 2 soda thoughhuh !! i am 15 yrs old and im trans + unlabeled + aroace and queer platonic i think . 
 
-‎ 
-i use he / him pronouns mostly , im mildly ok with it / its if ur an oomf . i am a transgender guy and im gay , and demiromantic + asexual i think bru . don't jokingly or even seriously flirt with me unless i allow u to ( i only allow like 2 people ever ) i dislike a lot of people who randomly get sexual .
+i use he/its pronouns , im ok with being referred to neutrally or objectively just not in a feminine aspect whatsoever really.
 
-‎ 
-interact with caution always or i might freak out . i may go randomly silent or just hide u if u remotely make me iffy . i donf mind cuddles unless i have dni in my pony name just know i will NOT strike up a convo or rp with u if u do so brochacho .
+im also neurodivergent (which is realllyyyyy obvious...) i have audhd , suspected bipolar and im plural . i dont like going in depth abt my conditions but just know the reason why im so offstandish and sometimes avoidwnt or rash is because of my disorders and the fact im very mentally unstable and ill ok? ok. also note i canreclaim the r slur due to my conditions and also bc ppl thought it was funny to call me a retard throughout most of my childhood lol 
 
-‎ 
-do not interact if your a proshipper / darkshipper or enable them , if u sexualize any of my favorite characters , hardcore + nonsharing yumeshippers , tcc , people who unironically use the term larp , heavily religious people (specifically hardcore christians due to my trauma and experiences pls respect that) , basic dni , people who casually talk abt topics like sh+ed etc , ex oomfs (u know who u r) , ai slop , people who are younger then 14 (or even people who are younger then me in general) or people that are literal adults pls bro 
 
-‎ 
-i like visual novels like higurashi (ive also watched the old + reboot anime) , ddlc , 811 , yttd , nso ; im currently reading love angel syndrome , totono , subahibi (out of pure curiosity) any recs would be appreciated , loosely getting into tohou slowly , serial expirements lain , haibane renmei , sfawtde , hetalia , umamusume , lucky star , ukagakas , homestuck , vocaloid , pjo , piafos , alien stage , omori , twst , generally anything greek mythology related or psychological horror , arcane , mlp etc . 
+ i like cookie run (ob+kingdom) , **splatoon** , percy jackson , visual novels , creepypastas , the single scarlet poppy in a field of stars , serial expirement lain , dandys world , **8:11** , popee the performer , homestuck , haibane renmei , hello sunshine , the sunbearer trials , omori , mlp , forsaken (very loosely im barely imvolved w the fandom and game) , ukagakas , early 2000s internet junk , lost media , and obscure lore of chuck e cheese .... yea.
 
-i dont endorse or encourage any of the controversy or controversial themes surrounding any of the medias i consume ( such as subahibi , totono , homestuck , hetalia , higurashi etc . ) i mainly consume proclaimed horror medias out of boredom or to see how depictions of serious themes are portrayed 
-+ also accounts for my **username— biscuit-tan** i do not support netrun-mon where many know the character from , netrunner stole biscuit-tans character along with many other characters to use for their magazine and the netrun-mon special which was rlly weird . 
+ i like music a lot too , im big on screamo sasscore vocaloid nintendocore videogameosts riotgrrl rock posthardcore vkei indie and yeayea yea anything among the lines of sounding like bright overbearing my space blinkies:) . i really really like the band **heart shaped hate** , theyre my fav duo oat even though the bands older then me . i also like iamerror ,  jack conte , harrison gordon , toxic lipstick , devi mccallion and like all her projects ever , flowersforpersephone , huntingunicornz , will wood , monomate and knifefightkyoto and whatever else is in my playlists
+
+ my dni list consists of just idiots . if u sugarcoat sensitive topics , if ur younger then me (yes even just by a year) , most roblox fandoms , basic dni criteria like racists homophobes fascists n shit , lolicon/shotacon things. , proshippers / darkshippers or anyone that enables them , house of puso fans , dsmp fans , most Of the genshin fandom or any hoyoverse game really , anyone thats a fan of any media ever made by vivziepop . i dont Know ill just deadass block anyone im not fond of
